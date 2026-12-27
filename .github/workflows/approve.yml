@@ -23,7 +23,7 @@ jobs:
     steps:
 
     - name: Install uniget
-      uses: uniget-org/uniget-action@v1
+      uses: uniget-org/uniget-action@v1.0.5
       with:
         prefix: helper
         tools: gojq

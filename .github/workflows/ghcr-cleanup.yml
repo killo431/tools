@@ -20,12 +20,12 @@ jobs:
     steps:
 
     - name: Checkout code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
       with:
         fetch-depth: 0
 
     - name: Install uniget
-      uses: uniget-org/uniget-action@v1
+      uses: uniget-org/uniget-action@v1.0.5
       with:
         prefix: helper
 
